@@ -5,13 +5,12 @@ import Workflow from "./components/Workflow";
 import Footer from "./components/Footer";
 import Pricing from "./components/Pricing";
 import Testimonials from "./components/Testimonials";
-import React, { useEffect } from 'react';
-
+import React, { useEffect } from "react";
 
 const App = () => {
-    useEffect(() => {
-      document.title = "Virtual Website";
-    }, []);
+  useEffect(() => {
+    document.title = "Virtual Website with React";
+  }, []);
   return (
     <>
       <Navbar />
@@ -22,7 +21,6 @@ const App = () => {
         <Pricing />
         <Testimonials />
         <Footer />
-        
       </div>
     </>
   );
